@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b202c">
+  <meta name="description" content="一份在雪夜里等你拆开的圣诞礼物。">
+  <meta property="og:title" content="雪夜来信 · 圣诞快乐">
+  <meta property="og:description" content="一份在雪夜里等你拆开的圣诞礼物。">
+  <meta property="og:type" content="website">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>雪夜来信 · 圣诞快乐</title>
+  <link rel="preload" as="image" href="assets/snowy-scene.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="scene" id="scene">
+    <div class="backdrop" aria-hidden="true"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <div class="snow" aria-hidden="true"></div>
+    <div class="starlight" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <span class="brand">A LITTLE CHRISTMAS WISH</span>
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false">
+        <span class="music-icon" aria-hidden="true">♫</span>
+        <span id="music-label">播放音乐</span>
+      </button>
+    </header>
+
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow"><span></span> A LETTER FOR YOU <span></span></p>
+      <h1 id="title">雪夜来信</h1>
+      <p class="subtitle">在这个有雪的夜晚，给你一份小小的惊喜。</p>
+    </section>
+
+    <div class="gift-area" id="gift-area">
+      <button class="gift-button" id="gift-button" type="button" aria-label="打开圣诞礼物，阅读祝福">
+        <span class="gift-glow" aria-hidden="true"></span>
+        <span class="gift-box" aria-hidden="true"><span class="ribbon-vertical"></span><span class="ribbon-horizontal"></span></span>
+        <span class="gift-lid" aria-hidden="true"><span class="lid-ribbon"></span><span class="bow bow-left"></span><span class="bow bow-right"></span><span class="bow-knot"></span></span>
+      </button>
+      <button class="gift-prompt" id="gift-prompt" type="button">轻点礼物，拆开一份祝福</button>
+    </div>
+
+    <div class="letter-layer" id="letter-layer" hidden>
+      <section class="letter" role="dialog" aria-modal="true" aria-labelledby="letter-title" tabindex="-1">
+        <button class="close-letter" id="close-letter" type="button" aria-label="关闭祝福">×</button>
+        <div class="letter-ornament" aria-hidden="true">✦</div>
+        <p class="letter-kicker">A WISH FOR YOU</p>
+        <h2 id="letter-title">圣诞快乐！</h2>
+        <div class="letter-rule" aria-hidden="true"><span>✳</span></div>
+        <div class="letter-copy">
+          <p>把树上最亮的那颗星送给你。</p>
+          <p>愿你忙了一整年，今晚也能慢悠悠地吃顿喜欢的饭，和惦记的人说上几句话。</p>
+          <p>很高兴今年也认识你。愿新的一年，我们还有好多次「有空出来玩」。</p>
+        </div>
+        <p class="signature">With warmth &amp; wishes <span>✦</span></p>
+        <button class="replay" id="replay" type="button">再看一次</button>
+      </section>
+    </div>
+    <p class="footer-note">MERRY CHRISTMAS <span>✦</span> WITH LOVE</p>
+    <audio id="music" src="assets/music.mp3" preload="none" loop></audio>
+    <p class="audio-status" id="audio-status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
